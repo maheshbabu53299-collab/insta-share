@@ -1,0 +1,10 @@
+/* Write your code here */
+.home-section {
+  background-color: whitesmoke;
+}
+
+@media screen and (max-width: 768px) {
+  .home-section {
+    background-color: #fff;
+  }
+}

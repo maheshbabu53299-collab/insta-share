@@ -1,0 +1,111 @@
+.header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: white;
+  border-bottom: 1px solid #dbdbdb;
+}
+.header-logo {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.logo {
+  height: 30px;
+}
+
+.header-logo p {
+  margin: 0px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.lists {
+  display: flex;
+  gap: 20px;
+  padding: 5px;
+  align-items: center;
+}
+
+.lists p {
+  margin: 0px;
+}
+.lists a {
+  text-decoration: none;
+  color: black;
+  font-weight: 600;
+}
+.logout {
+  background-color: rgb(13, 158, 255);
+  color: white;
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 20px;
+  margin: 0;
+}
+.search {
+  border: 0;
+  padding: 7px;
+  text-align: center;
+}
+.search-icon {
+  padding: 20px;
+  display: flex;
+  align-items: center;
+}
+.input {
+  width: 200px;
+  padding: 5px 8px;
+}
+.header-lists {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.desktop-header {
+  display: block;
+}
+
+.mobile-header {
+  display: none;
+}
+.header-lists a {
+  text-decoration: none;
+  color: black;
+}
+.hide-list {
+  font-size: 30px;
+}
+.three-lines {
+  background-color: transparent;
+  border: 0;
+  font-weight: 500;
+  font-size: 20px;
+}
+@media screen and (max-width: 768px) {
+  .header-logo h3 {
+    font-size: 18px;
+  }
+  .logout {
+    padding: 8px 10px;
+    font-size: 12px;
+    border-radius: 5px;
+  }
+  .desktop-header {
+    display: none;
+  }
+  .mobile-header {
+    display: block;
+    padding: 10px 30px;
+  }
+  .header {
+    border: 0;
+    justify-content: space-between;
+  }
+  .input {
+    width: 800px;
+  }
+  .search {
+    padding: 7px 16px;
+  }
+}
